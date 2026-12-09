@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import ZucchiniBars from "./pages/ZucchiniBars";
 import CarrotCheeseWaffles from "./pages/CarrotCheeseWaffles";
 import SweetPotatoMiniPizzas from "./pages/SweetPotatoMiniPizzas";
+import BakedCodFingers from "./pages/BakedCodFingers";
 
 const queryClient = new QueryClient();
 
@@ -17,7 +18,11 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<SweetPotatoMiniPizzas />} />
+          <Route path="/" element={<BakedCodFingers />} />
+          <Route path="/baked-cod-fingers" element={<BakedCodFingers />} />
+          <Route path="/baked-cod-fingers/*" element={<BakedCodFingers />} />
+          <Route path="/cod-fingers" element={<BakedCodFingers />} />
+          <Route path="/cod-fingers/*" element={<BakedCodFingers />} />
           <Route path="/mini-pizza" element={<SweetPotatoMiniPizzas />} />
           <Route path="/mini-pizza/*" element={<SweetPotatoMiniPizzas />} />
           <Route path="/mini-pizzas" element={<SweetPotatoMiniPizzas />} />
@@ -32,7 +37,7 @@ const App = () => (
           <Route path="/baked-zucchini-egg-cheese-bars" element={<ZucchiniBars />} />
           <Route path="/broccoli-tots" element={<Index />} />
           {/* Default fallback: always render the main recipe page */}
-          <Route path="*" element={<SweetPotatoMiniPizzas />} />
+          <Route path="*" element={<BakedCodFingers />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

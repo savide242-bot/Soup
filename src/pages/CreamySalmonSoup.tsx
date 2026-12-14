@@ -187,7 +187,7 @@ const CreamySalmonSoup = () => {
         <div className="relative overflow-hidden sm:rounded-b-3xl shadow-sm">
           <img
             src={creamySalmonSoupImg}
-            alt="Creamy salmon, sweet potato and broccoli soup served velvety smooth in a matte ceramic baby bowl with a soft silicone spoon on a warm wooden kitchen counter"
+            alt="Creamy salmon, sweet potato and broccoli soup with tender flakes of salmon and bright green broccoli bits in a white ceramic bowl with a spoon pouring velvety soup"
             width={820}
             height={1024}
             className="w-full h-[350px] sm:h-[440px] object-cover object-center"

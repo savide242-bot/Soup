@@ -55,7 +55,7 @@ const steps: Step[] = [
     title: "Add Broccoli & Gently Poach the Salmon",
     time: "5 min",
     body: "Stir in the chopped broccoli florets and nestle the wild salmon cubes into the warm broth. Cover and simmer gently for 4–5 minutes until the broccoli turns bright tender green and the salmon flakes opaque pink with a fork.",
-    tip: "Gentle poaching keeps salmon wonderfully moist and delicate rather than tough or dry — ideal for velvety baby soups.",
+    tip: "Gentle poaching keeps salmon wonderfully moist and delicate rather than tough or dry, ideal for velvety baby soups.",
   },
   {
     title: "Swirl in Creamy Milk & Blend to Baby's Stage",
@@ -80,7 +80,7 @@ const baseIngredients = [
   {
     amount: 1,
     unit: "medium",
-    item: "sweet potato, peeled & finely cubed (approx. 200 g — rich in Vitamin A)",
+    item: "sweet potato, peeled & finely cubed (approx. 200 g, rich in Vitamin A)",
   },
   {
     amount: 1,
@@ -123,7 +123,7 @@ const CreamySalmonSoup = () => {
       try {
         await navigator.share({
           title: "Creamy Salmon, Sweet Potato & Broccoli Soup (6+ Months)",
-          text: "Check out this velvety, omega-3-rich creamy salmon, sweet potato & broccoli soup — an easy, nourishing meal for babies 6+ months!",
+          text: "Check out this velvety, omega-3-rich creamy salmon, sweet potato & broccoli soup: an easy, nourishing meal for babies 6+ months!",
           url: window.location.href,
         });
       } catch {
@@ -232,7 +232,7 @@ const CreamySalmonSoup = () => {
           <p className="text-xs sm:text-sm text-gray-600 mb-4 leading-relaxed">
             A velvety, naturally sweet, and deeply nourishing baby soup combining wild omega-3
             salmon, beta-carotene-rich sweet potato, and tender broccoli simmered in creamy coconut
-            or whole milk — zero added salt and gentle on developing tummies from 6+ months.
+            or whole milk, with zero added salt and gentle on developing tummies from 6+ months.
           </p>
 
           {/* Metrics Grid */}
@@ -316,16 +316,6 @@ const CreamySalmonSoup = () => {
               <p className="text-[8.5px] text-gray-500 font-medium">{desc}</p>
             </div>
           ))}
-        </div>
-
-        <div className="mt-3.5 bg-gradient-to-r from-amber-50/80 via-orange-50/40 to-emerald-50/70 p-3.5 rounded-xl border border-amber-200/70 text-xs text-gray-700 leading-relaxed shadow-2xs">
-          <p>
-            <strong>Why pediatric dietitians love salmon, sweet potato &amp; broccoli together:</strong>{" "}
-            Wild salmon is one of the richest whole-food sources of brain-building DHA omega-3 and
-            Vitamin D, while sweet potato brings natural sweetness, potassium, and soothing fiber.
-            Adding broccoli contributes Vitamin C that boosts mineral absorption — creating a
-            complete, balanced first meal in one comforting bowl.
-          </p>
         </div>
       </section>
 
@@ -420,7 +410,7 @@ const CreamySalmonSoup = () => {
               oil for an ultra-creamy, 100% dairy-free bowl.<br />
               • <strong>Veggie swaps:</strong> Swap broccoli for cauliflower, zucchini, or sweet
               green peas for a gentle variation.<br />
-              • <strong>Allergen note:</strong> Finfish (salmon) is a common allergen — offer a
+              • <strong>Allergen note:</strong> Finfish (salmon) is a common allergen: offer a
               small spoonful earlier in the day for the first 2–3 exposures and watch for tolerance.
             </span>
           </div>
@@ -539,7 +529,7 @@ const CreamySalmonSoup = () => {
               age: "9–11 mo",
               title: "Thick Mash with Tiny Soft Flecks",
               badgeBg: "bg-amber-600",
-              text: "Pulse the blender just 3–4 times so soft broccoli tips and delicate salmon flakes remain suspended in the thick sweet potato base — great for practicing jaw munching and thicker spoon textures.",
+              text: "Pulse the blender just 3–4 times so soft broccoli tips and delicate salmon flakes remain suspended in the thick sweet potato base, great for practicing jaw munching and thicker spoon textures.",
             },
             {
               age: "12+ mo & Toddlers",
@@ -630,7 +620,7 @@ const CreamySalmonSoup = () => {
           <div className="rounded-2xl overflow-hidden border border-stone-100 bg-[#FAF7F0]">
             <img
               src={babybitesAppShowcaseImg}
-              alt="BabyBites — Simple, nourishing meals for every stage. Real recipes, smart meal planner, and supportive moms community."
+              alt="BabyBites: Simple, nourishing meals for every stage. Real recipes, smart meal planner, and supportive moms community."
               className="w-full h-auto block"
             />
           </div>

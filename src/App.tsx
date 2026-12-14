@@ -8,6 +8,7 @@ import ZucchiniBars from "./pages/ZucchiniBars";
 import CarrotCheeseWaffles from "./pages/CarrotCheeseWaffles";
 import SweetPotatoMiniPizzas from "./pages/SweetPotatoMiniPizzas";
 import BakedCodFingers from "./pages/BakedCodFingers";
+import CreamySalmonSoup from "./pages/CreamySalmonSoup";
 
 const queryClient = new QueryClient();
 
@@ -18,7 +19,13 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<BakedCodFingers />} />
+          <Route path="/" element={<CreamySalmonSoup />} />
+          <Route path="/creamy-salmon-soup" element={<CreamySalmonSoup />} />
+          <Route path="/creamy-salmon-soup/*" element={<CreamySalmonSoup />} />
+          <Route path="/salmon-soup" element={<CreamySalmonSoup />} />
+          <Route path="/salmon-soup/*" element={<CreamySalmonSoup />} />
+          <Route path="/creamy-salmon-sweet-potato-broccoli-soup" element={<CreamySalmonSoup />} />
+          <Route path="/creamy-salmon-sweet-potato-broccoli-soup/*" element={<CreamySalmonSoup />} />
           <Route path="/baked-cod-fingers" element={<BakedCodFingers />} />
           <Route path="/baked-cod-fingers/*" element={<BakedCodFingers />} />
           <Route path="/cod-fingers" element={<BakedCodFingers />} />
@@ -37,7 +44,7 @@ const App = () => (
           <Route path="/baked-zucchini-egg-cheese-bars" element={<ZucchiniBars />} />
           <Route path="/broccoli-tots" element={<Index />} />
           {/* Default fallback: always render the main recipe page */}
-          <Route path="*" element={<BakedCodFingers />} />
+          <Route path="*" element={<CreamySalmonSoup />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
